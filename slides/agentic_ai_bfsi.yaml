@@ -1,0 +1,69 @@
+theme: agentic
+title: "Agentic AI for BFSI"
+hashtags: "#AgenticAI #BFSI #AIAutomation #FinTech #LLMs"
+
+slides:
+
+  - type: cover
+    tag: "Agentic AI"
+    title: "Why BFSI Leaders Are Moving to Agentic AI in 2025"
+    subtitle: "5 patterns that are replacing static automation pipelines across banking and insurance."
+    hashtags: "#AgenticAI #BFSI #AIAutomation #FinTech #LLMs"
+
+  - type: content
+    eyebrow: "The shift"
+    title: "Static automation is hitting a ceiling"
+    points:
+      - "RPA bots break when processes change. Maintenance cost now exceeds build cost at most large banks."
+      - "Rule-based decisioning cannot handle document variability at scale without constant human review."
+      - "LLM-native agents reason, adapt, and recover from edge cases without hard-coded exception handling."
+      - "The shift is not from manual to automated. It is from brittle to adaptive."
+
+  - type: stat
+    eyebrow: "The impact"
+    title: "What agentic AI delivers in production"
+    stat: "60-80%"
+    stat_label: "reduction in manual review time (BFSI doc processing)"
+    context: "Across loan origination, trade finance, and KYC workflows, agentic pipelines with human-in-the-loop checkpoints consistently outperform rule-based systems on both accuracy and throughput."
+
+  - type: content
+    eyebrow: "Pattern 1"
+    title: "Orchestrator-Worker architecture"
+    points:
+      - "A planner LLM breaks the task into sub-goals and routes to specialist agents."
+      - "Worker agents handle discrete functions: document extraction, compliance check, decisioning, notification."
+      - "Reduces prompt complexity and keeps each agent within a reliable reasoning boundary."
+      - "Implemented via LangGraph or custom state machine; works with Claude API tool use."
+
+  - type: content
+    eyebrow: "Pattern 2"
+    title: "RAG-augmented decisioning agents"
+    points:
+      - "Agents retrieve relevant policy, regulation, or precedent before generating a decision or recommendation."
+      - "Vector store (pgvector or Pinecone) + re-ranker keeps context fresh without retraining."
+      - "Critical for AML, credit risk, and benefits eligibility where regulatory context changes frequently."
+      - "Evaluation via RAGAS: faithfulness, answer relevancy, context recall scored per run."
+
+  - type: twostat
+    title: "The human-in-the-loop balance"
+    stats:
+      - value: "95%"
+        label: "Straight-through rate (routine cases)"
+      - value: "5%"
+        label: "Escalated to human review (edge cases)"
+    context: "Well-designed agentic systems route confidently on high-certainty cases and surface uncertainty cleanly. The goal is not full automation but appropriate automation."
+
+  - type: content
+    eyebrow: "What to avoid"
+    title: "Common failure modes in enterprise agentic AI"
+    points:
+      - "Prompt overloading: one agent trying to do too much leads to inconsistent outputs."
+      - "No evaluation baseline: shipping without a scored eval suite means you cannot detect regression."
+      - "Missing human escalation path: regulators expect documented override mechanisms in BFSI."
+      - "Ignoring latency budgets: multi-agent chains can breach SLAs if not profiled early."
+
+  - type: cta
+    tag: "Follow for more"
+    title: "Which agentic pattern are you exploring?"
+    cta_line: "Follow for weekly deep-dives on enterprise AI implementation across BFSI and Government."
+    prompt: "Drop your use case in the comments. I read every reply."
